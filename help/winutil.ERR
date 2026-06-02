@@ -1,0 +1,17 @@
+Microsoft (R) Help Compiler
+HCRTF 4.01.0950
+Copyright (c) Microsoft Corp 1990 - 1995. All rights reserved.
+winutils.HPJ
+    HC3097: Warning: winutils.HPJ : 
+	The [BUILDTAGS] section is missing in the Project file.
+9	Topics
+12	Jumps
+18	Keywords
+6	Bitmaps
+
+
+File size: 20,202
+Bitmaps: 8,223 bytes
+Hall+Zeck compression decreased help file by 3,687 bytes.
+Compile time: 0 minutes, 1 second
+0 notes, 1 warning

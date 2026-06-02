@@ -1,0 +1,35 @@
+; This file is maintained by HCW. Do not modify this file directly.
+
+
+[OPTIONS]
+HCW=0
+COMPRESS=12 Hall Zeck
+ERRORLOG=winutil.ERR
+LCID=0x409 0x0 0x0 ;English (United States)
+REPORT=Yes
+CONTENTS=About...
+TITLE=WinUtils
+CNT=.\Winutils.cnt
+COPYRIGHT=Copyright © 1997 Thomas C. Goff
+INDEX_SEPARATORS=","
+HLP=.\winutils.hlp
+
+[FILES]
+.\WinUtil.RTF
+
+[MAP]
+#define WinRenS	8
+#define WinRen	4
+#define WinMoveS	6
+#define WinMove	2
+#define WinDelS	7
+#define WinDel	3
+#define WinCopyS	5
+#define WinCopy	1
+#define About...	0
+
+[WINDOWS]
+main="WinUtils",(236,0,758,645),27648
+
+[CONFIG]
+BrowseButtons ()

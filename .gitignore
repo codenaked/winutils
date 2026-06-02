@@ -1,0 +1,100 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Local environment/config
+.env
+.env.*
+*.local
+
+# Archives and packaged outputs
+*.7z
+*.gz
+*.zip
+*.tar
+*.tgz
+*.bz2
+*.rar
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.pdb
+*.idb
+*.ilk
+*.exp
+
+# Build outputs
+build/
+Build/
+bin/
+Bin/
+obj/
+Obj/
+x64/
+x86/
+Debug/
+Release/
+[Dd]ebug*/
+[Rr]elease*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+compile_commands.json
+Makefile
+makedep*
+
+# Autotools / configure
+aclocal.m4
+autom4te.cache/
+m4/
+config.log
+config.status
+libtool
+
+# Visual Studio / VS Code / JetBrains
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.ncb
+*.ipch
+*.code-workspace
+.vscode/
+.idea/
+*.iml
+
+# Test and coverage outputs
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+

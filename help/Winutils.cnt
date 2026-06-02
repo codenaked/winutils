@@ -1,0 +1,15 @@
+:Base WINUTIL.HLP>main
+:Title 
+1 About WinUtils...=About...@WinUtils.hlp>main
+1 WinCopy 97
+2 About WinCopy...=WinCopy@WinUtils.hlp>main
+2 Switches=WinCopyS@WinUtils.hlp>main
+1 WinMove 97
+2 About WinMove...=WinMove@WinUtils.hlp>main
+2 Switches=WinMoveS@WinUtils.hlp>main
+1 WinDel 97
+2 About WinDel...=WinDel@WinUtils.hlp>main
+2 Switches=WinDelS@WinUtils.hlp>main
+1 WinRen 97
+2 About WinRen...=WinRen@WinUtils.hlp>main
+2 Switches=WinRenS@WinUtils.hlp>main
